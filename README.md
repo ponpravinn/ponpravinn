@@ -6,6 +6,7 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-ponpravinn-181717?style=for-the-badge&logo=github)](https://github.com/ponpravinn)
 [![Flagship Repo](https://img.shields.io/badge/Flagship-Solo_Leveling_Institution-0ea5e9?style=for-the-badge)](https://github.com/ponpravinn/solo-leveling-institution)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://solo-leveling-institution.vercel.app)
 
 </div>
 
@@ -13,7 +14,7 @@
 
 ## Featured Project
 
-### [`solo-leveling-institution`](https://github.com/ponpravinn/solo-leveling-institution) — *Solo Leveling: The Institution for Self Improvement*
+### [`solo-leveling-institution`](https://github.com/ponpravinn/solo-leveling-institution) — *Solo Leveling: The Institution for Self Improvement* · [Live Demo](https://solo-leveling-institution.vercel.app)
 > Full-stack AI-powered personal development institution combining deterministic progression & accountability engines with adaptive AI coaching across **12 controlled engineering phases**.
 
 | Layer | Highlights |
